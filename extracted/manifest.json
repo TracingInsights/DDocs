@@ -104669,6 +104669,16 @@
     "success": true,
     "tables_extracted": 1
   },
+  "documents/2026/qatar-grand-prix/free-practice-3-classification.pdf": {
+    "doc_type": "classification",
+    "error": null,
+    "extracted_at": "2026-11-28T18:57:27Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:1e112923567ab8e9a6c40f91be3e33cd4cc467715212bc7db8b1bd1246b1af37",
+    "success": true,
+    "tables_extracted": 1
+  },
   "documents/2026/qatar-grand-prix/infringement-car-11-media-commitment.pdf": {
     "doc_type": "infringement",
     "error": null,
@@ -104719,6 +104729,16 @@
     "success": true,
     "tables_extracted": 2
   },
+  "documents/2026/qatar-grand-prix/infringement-free-practice-3-deleted-lap-times.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-11-28T18:57:28Z",
+    "images_extracted": 0,
+    "pages": 3,
+    "source_hash": "sha256:b08e48eaf87ea2c3462b292bb593da771a5f6781747ebb5c99b51d021238d3f1",
+    "success": true,
+    "tables_extracted": 1
+  },
   "documents/2026/qatar-grand-prix/post-qualifying-procedure.pdf": {
     "doc_type": "procedure",
     "error": null,
@@ -104728,6 +104748,16 @@
     "source_hash": "sha256:183b2ee95f05082bfd77c5f68a9734181d8f3818163cda7a406081c145ad3459",
     "success": true,
     "tables_extracted": 0
+  },
+  "documents/2026/qatar-grand-prix/power-unit-information-v2.pdf": {
+    "doc_type": "pu-elements",
+    "error": null,
+    "extracted_at": "2026-11-28T18:57:28Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:6cd343f323f835f9d66de778fb0f4fcfce5de48fe862433265fffe0ada642d6a",
+    "success": true,
+    "tables_extracted": 6
   },
   "documents/2026/qatar-grand-prix/power-unit-information.pdf": {
     "doc_type": "pu-elements",
@@ -104796,6 +104826,26 @@
     "images_extracted": 0,
     "pages": 1,
     "source_hash": "sha256:3d800b74e6cd774d76dbea8be782742d0cf2f90e0a7151a0095b351dd0e4f8b9",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/qatar-grand-prix/summons-car-5-alleged-impeding-by-car-51.pdf": {
+    "doc_type": "summons",
+    "error": null,
+    "extracted_at": "2026-11-28T18:57:29Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:889d1baf8dc1cb62a8b2e2946d9c03a936acfdcd2e1679fcd013b283481b1f89",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/qatar-grand-prix/summons-car-51-alleged-impeding-of-car-5.pdf": {
+    "doc_type": "summons",
+    "error": null,
+    "extracted_at": "2026-11-28T18:57:29Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:500f489f24cb86b6a74c5060b18d9220cf49a97e9f07505e1a687fecbf2f7e3b",
     "success": true,
     "tables_extracted": 0
   },
