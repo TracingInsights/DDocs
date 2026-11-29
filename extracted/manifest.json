@@ -104789,6 +104789,16 @@
     "success": true,
     "tables_extracted": 1
   },
+  "documents/2026/qatar-grand-prix/infringement-race-deleted-lap-times.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-11-29T18:03:05Z",
+    "images_extracted": 0,
+    "pages": 3,
+    "source_hash": "sha256:4a33a95da7bfbfe194be08a6090a1b720c30b00c906755972429723ddda5a384",
+    "success": true,
+    "tables_extracted": 1
+  },
   "documents/2026/qatar-grand-prix/p3-and-qualifying-scrutineering.pdf": {
     "doc_type": "scrutineering",
     "error": null,
@@ -104869,6 +104879,16 @@
     "success": true,
     "tables_extracted": 1
   },
+  "documents/2026/qatar-grand-prix/provisional-race-classification.pdf": {
+    "doc_type": "classification",
+    "error": null,
+    "extracted_at": "2026-11-29T18:03:07Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:4396a43c4c6f18fd3da0718fc33cde9cbafb4bb1f1e3ec6e7e315f925c7b63ec",
+    "success": true,
+    "tables_extracted": 3
+  },
   "documents/2026/qatar-grand-prix/provisional-starting-grid.pdf": {
     "doc_type": "starting-grid",
     "error": null,
@@ -104946,6 +104966,16 @@
     "images_extracted": 0,
     "pages": 1,
     "source_hash": "sha256:3d800b74e6cd774d76dbea8be782742d0cf2f90e0a7151a0095b351dd0e4f8b9",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/qatar-grand-prix/summons-car-18-alleged-unsafe-act.pdf": {
+    "doc_type": "summons",
+    "error": null,
+    "extracted_at": "2026-11-29T18:03:08Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:4165542c5f40e1a43175b7b4cb042f0c5fc122a4df11a85cce74250e9c134903",
     "success": true,
     "tables_extracted": 0
   },

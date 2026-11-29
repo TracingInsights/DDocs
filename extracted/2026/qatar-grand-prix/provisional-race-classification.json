@@ -1,0 +1,54 @@
+{
+  "category": null,
+  "date": "2026-11-29",
+  "doc_number": "46",
+  "doc_type": "classification",
+  "event_name": "Qatar Grand Prix",
+  "event_slug": "qatar-grand-prix",
+  "extracted_at": "2026-11-29T18:03:07Z",
+  "from": "The Stewards",
+  "images_extracted": 0,
+  "pages": 2,
+  "source_hash": "sha256:4396a43c4c6f18fd3da0718fc33cde9cbafb4bb1f1e3ec6e7e315f925c7b63ec",
+  "source_pdf": "documents/2026/qatar-grand-prix/provisional-race-classification.pdf",
+  "tables": [
+    {
+      "bbox": [
+        193.67,
+        189.38,
+        572.36,
+        420.33
+      ],
+      "columns": 3,
+      "page": 2,
+      "rows": 19
+    },
+    {
+      "bbox": [
+        193.67,
+        428.28,
+        572.36,
+        476.82
+      ],
+      "columns": 2,
+      "page": 2,
+      "rows": 4
+    },
+    {
+      "bbox": [
+        193.67,
+        489.72,
+        572.36,
+        513.97
+      ],
+      "columns": 2,
+      "page": 2,
+      "rows": 2
+    }
+  ],
+  "tables_extracted": 3,
+  "time": "20:42",
+  "title": "Provisional Race Classification",
+  "to": "All Teams, All Officials",
+  "year": 2026
+}
