@@ -104619,6 +104619,16 @@
     "success": true,
     "tables_extracted": 0
   },
+  "documents/2026/qatar-grand-prix/decision-qualifying-sc2-sc1-times.pdf": {
+    "doc_type": "decision",
+    "error": null,
+    "extracted_at": "2026-11-29T12:12:38Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:fd550887cdac8d97d3c4e4f7b9448be23f8d0610b925f98e65cb1dfaeb960f05",
+    "success": true,
+    "tables_extracted": 1
+  },
   "documents/2026/qatar-grand-prix/drivers-meeting-covers-on-time-and-restricted-period-three.pdf": {
     "doc_type": "drivers-meeting",
     "error": null,
@@ -104638,6 +104648,16 @@
     "source_hash": "sha256:1d4e6216e81a1a0ff79befabf269f2ecfd581aa3caa3d2b9033fe6e5bb1d5c2b",
     "success": true,
     "tables_extracted": 0
+  },
+  "documents/2026/qatar-grand-prix/final-qualifying-classification.pdf": {
+    "doc_type": "classification",
+    "error": null,
+    "extracted_at": "2026-11-29T12:12:40Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:c58f6f451e31507d677acc014ad576b25e4f5a96346a03b8972712f02dfa6631",
+    "success": true,
+    "tables_extracted": 1
   },
   "documents/2026/qatar-grand-prix/fp1-and-fp2-scrutineering.pdf": {
     "doc_type": "scrutineering",
@@ -104699,6 +104719,16 @@
     "success": true,
     "tables_extracted": 0
   },
+  "documents/2026/qatar-grand-prix/infringement-car-51-unnecessarily-impeding-of-car-5.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-11-29T12:12:41Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:8b581056c7baea6825da036a482c9128a194407e08b6b6012a4f2382eac01605",
+    "success": true,
+    "tables_extracted": 0
+  },
   "documents/2026/qatar-grand-prix/infringement-car-6-unsafe-act.pdf": {
     "doc_type": "infringement",
     "error": null,
@@ -104739,6 +104769,26 @@
     "success": true,
     "tables_extracted": 1
   },
+  "documents/2026/qatar-grand-prix/infringement-qualifying-deleted-lap-times.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-11-29T12:12:41Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:dfd03c8360cfa98ab9324d0f61f1df5911fec26611b49baa8c9477f32957fd59",
+    "success": true,
+    "tables_extracted": 1
+  },
+  "documents/2026/qatar-grand-prix/p3-and-qualifying-scrutineering.pdf": {
+    "doc_type": "scrutineering",
+    "error": null,
+    "extracted_at": "2026-11-29T12:12:41Z",
+    "images_extracted": 0,
+    "pages": 6,
+    "source_hash": "sha256:3ef4bb1f6c1f716a5863e3e7185076404200e9e596aadcfe78b21250a0cf9a6c",
+    "success": true,
+    "tables_extracted": 0
+  },
   "documents/2026/qatar-grand-prix/post-qualifying-procedure.pdf": {
     "doc_type": "procedure",
     "error": null,
@@ -104746,6 +104796,16 @@
     "images_extracted": 1,
     "pages": 4,
     "source_hash": "sha256:183b2ee95f05082bfd77c5f68a9734181d8f3818163cda7a406081c145ad3459",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/qatar-grand-prix/post-race-procedure.pdf": {
+    "doc_type": "procedure",
+    "error": null,
+    "extracted_at": "2026-11-29T12:12:42Z",
+    "images_extracted": 1,
+    "pages": 4,
+    "source_hash": "sha256:f8847125b1571ee3d32292701425e0c28c92448a52b156c5675ada1ff476cef9",
     "success": true,
     "tables_extracted": 0
   },
@@ -104768,6 +104828,36 @@
     "source_hash": "sha256:fa7a2c31f1e2632e34df82551eb3b6fda7a7f0250be5a4a38824063c3855ce46",
     "success": true,
     "tables_extracted": 6
+  },
+  "documents/2026/qatar-grand-prix/pre-race-procedure.pdf": {
+    "doc_type": "procedure",
+    "error": null,
+    "extracted_at": "2026-11-29T12:12:42Z",
+    "images_extracted": 1,
+    "pages": 3,
+    "source_hash": "sha256:698bb70b433852dec1451804c8f4d868bd191fcd7dff7cbf20a370e58a3aa336",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/qatar-grand-prix/provisional-qualifying-classification.pdf": {
+    "doc_type": "classification",
+    "error": null,
+    "extracted_at": "2026-11-29T12:12:43Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:356e75dded35a02bd071349c3dcf10b3efc7bbc30868d4611b11bd033c8b35b6",
+    "success": true,
+    "tables_extracted": 1
+  },
+  "documents/2026/qatar-grand-prix/provisional-starting-grid.pdf": {
+    "doc_type": "starting-grid",
+    "error": null,
+    "extracted_at": "2026-11-29T12:12:45Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:5a2067bfeb60d356ef9af0363065e2a0bd6106c9380fa6370050e4b5a7f12682",
+    "success": true,
+    "tables_extracted": 0
   },
   "documents/2026/qatar-grand-prix/pu-elements-used-per-driver-up-to-now.pdf": {
     "doc_type": "pu-elements",
