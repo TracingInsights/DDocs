@@ -104569,6 +104569,16 @@
     "success": true,
     "tables_extracted": 1
   },
+  "documents/2026/qatar-grand-prix/championship-points.pdf": {
+    "doc_type": "championship-points",
+    "error": null,
+    "extracted_at": "2026-11-30T19:05:40Z",
+    "images_extracted": 0,
+    "pages": 5,
+    "source_hash": "sha256:68be6099f51d63350d277a718dad93e8295ff17145b0f4242653fa08ec1e25c9",
+    "success": true,
+    "tables_extracted": 4
+  },
   "documents/2026/qatar-grand-prix/competition-notes-circuit-map-pit-lane-drawing-emergency-exits-map-and-red-zone.pdf": {
     "doc_type": "circuit-map",
     "error": null,
@@ -104659,6 +104669,16 @@
     "success": true,
     "tables_extracted": 1
   },
+  "documents/2026/qatar-grand-prix/final-race-classification.pdf": {
+    "doc_type": "classification",
+    "error": null,
+    "extracted_at": "2026-11-30T19:05:44Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:b352e624a8d164b6adb33677a6160e0836c38b9718808633908403388da81168",
+    "success": true,
+    "tables_extracted": 3
+  },
   "documents/2026/qatar-grand-prix/final-starting-grid.pdf": {
     "doc_type": "starting-grid",
     "error": null,
@@ -104716,6 +104736,16 @@
     "images_extracted": 0,
     "pages": 2,
     "source_hash": "sha256:849fce9d260eb1ec551cf3bd996d33f3bd87a0ee57491129b28a88f972258fa6",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/qatar-grand-prix/infringement-car-18-unsafe-act.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-11-30T19:05:45Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:db8924a10443c24328633ec924f182c19c4d879e7c41f19ab2bb39edf787a3be",
     "success": true,
     "tables_extracted": 0
   },
@@ -104946,6 +104976,16 @@
     "images_extracted": 9,
     "pages": 7,
     "source_hash": "sha256:61fae3b9f55f26aee0ceb2f7d0996a3ec577f9bd27978842a9a94c6add01a577",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/qatar-grand-prix/race-scrutineering.pdf": {
+    "doc_type": "scrutineering",
+    "error": null,
+    "extracted_at": "2026-11-30T19:05:45Z",
+    "images_extracted": 0,
+    "pages": 5,
+    "source_hash": "sha256:cc6963735b1b477bb361cb5105749ef376ecd1c9efe33494d9f118b253c9eaa2",
     "success": true,
     "tables_extracted": 0
   },

@@ -1,0 +1,54 @@
+{
+  "category": null,
+  "date": "2026-11-29",
+  "doc_number": "50",
+  "doc_type": "classification",
+  "event_name": "Qatar Grand Prix",
+  "event_slug": "qatar-grand-prix",
+  "extracted_at": "2026-11-30T19:05:44Z",
+  "from": "The Stewards",
+  "images_extracted": 0,
+  "pages": 2,
+  "source_hash": "sha256:b352e624a8d164b6adb33677a6160e0836c38b9718808633908403388da81168",
+  "source_pdf": "documents/2026/qatar-grand-prix/final-race-classification.pdf",
+  "tables": [
+    {
+      "bbox": [
+        193.11,
+        189.38,
+        572.29,
+        420.33
+      ],
+      "columns": 4,
+      "page": 2,
+      "rows": 19
+    },
+    {
+      "bbox": [
+        193.11,
+        428.28,
+        572.29,
+        476.82
+      ],
+      "columns": 3,
+      "page": 2,
+      "rows": 4
+    },
+    {
+      "bbox": [
+        193.11,
+        489.72,
+        572.29,
+        513.97
+      ],
+      "columns": 2,
+      "page": 2,
+      "rows": 2
+    }
+  ],
+  "tables_extracted": 3,
+  "time": "22:40",
+  "title": "Final Race Classification",
+  "to": "All Teams, All Officials",
+  "year": 2026
+}
