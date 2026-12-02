@@ -94209,6 +94209,16 @@
     "success": true,
     "tables_extracted": 0
   },
+  "documents/2026/abu-dhabi-grand-prix/competition-notes-pirelli-preview.pdf": {
+    "doc_type": "pirelli-preview",
+    "error": null,
+    "extracted_at": "2026-12-02T13:08:04Z",
+    "images_extracted": 1,
+    "pages": 2,
+    "source_hash": "sha256:7e345630265cf98cc64c88a8381d52755e13d3e30cb98b6217b7306ea4170157",
+    "success": true,
+    "tables_extracted": 2
+  },
   "documents/2026/abu-dhabi-grand-prix/competition-visa.pdf": {
     "doc_type": "competition-visa",
     "error": null,
@@ -94216,6 +94226,16 @@
     "images_extracted": 0,
     "pages": 10,
     "source_hash": "sha256:d77a64170cd31f9c16e65981383fbacde740c661bb2e3141884c7af712783213",
+    "success": true,
+    "tables_extracted": 8
+  },
+  "documents/2026/abu-dhabi-grand-prix/timetable-v2.pdf": {
+    "doc_type": "timetable",
+    "error": null,
+    "extracted_at": "2026-12-02T13:08:05Z",
+    "images_extracted": 0,
+    "pages": 6,
+    "source_hash": "sha256:098efb46a37700857e5d4cd4b60abd1b380ef8f005817365be0da49f74b8a584",
     "success": true,
     "tables_extracted": 8
   },

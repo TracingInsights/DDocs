@@ -1,0 +1,109 @@
+{
+  "category": null,
+  "date": "2026-12-02",
+  "doc_number": "3",
+  "doc_type": "timetable",
+  "event_name": "Abu Dhabi Grand Prix",
+  "event_slug": "abu-dhabi-grand-prix",
+  "extracted_at": "2026-12-02T13:08:05Z",
+  "from": "The Stewards",
+  "images_extracted": 0,
+  "pages": 6,
+  "source_hash": "sha256:098efb46a37700857e5d4cd4b60abd1b380ef8f005817365be0da49f74b8a584",
+  "source_pdf": "documents/2026/abu-dhabi-grand-prix/timetable-v2.pdf",
+  "tables": [
+    {
+      "bbox": [
+        22.59,
+        170.26,
+        561.1,
+        613.22
+      ],
+      "columns": 5,
+      "page": 2,
+      "rows": 23
+    },
+    {
+      "bbox": [
+        22.6,
+        170.26,
+        561.09,
+        760.93
+      ],
+      "columns": 5,
+      "page": 3,
+      "rows": 32
+    },
+    {
+      "bbox": [
+        22.59,
+        170.26,
+        561.09,
+        621.92
+      ],
+      "columns": 5,
+      "page": 4,
+      "rows": 25
+    },
+    {
+      "bbox": [
+        22.59,
+        170.26,
+        561.09,
+        546.62
+      ],
+      "columns": 5,
+      "page": 5,
+      "rows": 21
+    },
+    {
+      "bbox": [
+        22.6,
+        170.26,
+        561.09,
+        207.78
+      ],
+      "columns": 2,
+      "page": 6,
+      "rows": 2
+    },
+    {
+      "bbox": [
+        22.6,
+        243.74,
+        561.09,
+        300.09
+      ],
+      "columns": 5,
+      "page": 6,
+      "rows": 4
+    },
+    {
+      "bbox": [
+        22.6,
+        336.04,
+        561.09,
+        411.22
+      ],
+      "columns": 5,
+      "page": 6,
+      "rows": 5
+    },
+    {
+      "bbox": [
+        22.6,
+        447.17,
+        561.09,
+        522.35
+      ],
+      "columns": 5,
+      "page": 6,
+      "rows": 5
+    }
+  ],
+  "tables_extracted": 8,
+  "time": "17:00",
+  "title": "Timetable V2",
+  "to": "All Teams, All Officials",
+  "year": 2026
+}
