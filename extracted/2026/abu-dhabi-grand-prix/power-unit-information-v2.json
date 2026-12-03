@@ -1,0 +1,87 @@
+{
+  "category": null,
+  "date": "2026-12-03",
+  "doc_number": "9",
+  "doc_type": "pu-elements",
+  "event_name": "Abu Dhabi Grand Prix",
+  "event_slug": "abu-dhabi-grand-prix",
+  "extracted_at": "2026-12-03T15:38:20Z",
+  "from": "The FIA Formula 1 Race Director",
+  "images_extracted": 0,
+  "pages": 2,
+  "source_hash": "sha256:c66ee41baaf7b68fc5bbf1f5cf26723bce4f7be207ecda3e0c1df1e897b6420e",
+  "source_pdf": "documents/2026/abu-dhabi-grand-prix/power-unit-information-v2.pdf",
+  "tables": [
+    {
+      "bbox": [
+        43.54,
+        195.05,
+        188.65,
+        299.74
+      ],
+      "columns": 2,
+      "page": 2,
+      "rows": 5
+    },
+    {
+      "bbox": [
+        43.54,
+        378.76,
+        552.39,
+        447.34
+      ],
+      "columns": 7,
+      "page": 2,
+      "rows": 4
+    },
+    {
+      "bbox": [
+        43.54,
+        452.54,
+        543.0,
+        546.14
+      ],
+      "columns": 7,
+      "page": 2,
+      "rows": 5
+    },
+    {
+      "bbox": [
+        43.54,
+        585.72,
+        552.39,
+        707.54
+      ],
+      "columns": 7,
+      "page": 2,
+      "rows": 3
+    },
+    {
+      "bbox": [
+        43.54,
+        712.96,
+        261.41,
+        811.95
+      ],
+      "columns": 3,
+      "page": 2,
+      "rows": 4
+    },
+    {
+      "bbox": [
+        334.23,
+        712.96,
+        552.39,
+        811.95
+      ],
+      "columns": 3,
+      "page": 2,
+      "rows": 4
+    }
+  ],
+  "tables_extracted": 6,
+  "time": "19:30",
+  "title": "Power Unit Information V2",
+  "to": "All Teams, All Officials",
+  "year": 2026
+}

@@ -94219,6 +94219,16 @@
     "success": true,
     "tables_extracted": 0
   },
+  "documents/2026/abu-dhabi-grand-prix/competition-notes-circuit-map-pit-lane-drawing-emergency-exits-map-and-red-zone.pdf": {
+    "doc_type": "circuit-map",
+    "error": null,
+    "extracted_at": "2026-12-03T15:38:13Z",
+    "images_extracted": 4,
+    "pages": 5,
+    "source_hash": "sha256:085505fa8865d3bf41a77bfb5633121197a94cd4d41e44a5e93ecea7872a8644",
+    "success": true,
+    "tables_extracted": 1
+  },
   "documents/2026/abu-dhabi-grand-prix/competition-notes-pirelli-preview.pdf": {
     "doc_type": "pirelli-preview",
     "error": null,
@@ -94249,6 +94259,16 @@
     "success": true,
     "tables_extracted": 0
   },
+  "documents/2026/abu-dhabi-grand-prix/power-unit-information-v2.pdf": {
+    "doc_type": "pu-elements",
+    "error": null,
+    "extracted_at": "2026-12-03T15:38:20Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:c66ee41baaf7b68fc5bbf1f5cf26723bce4f7be207ecda3e0c1df1e897b6420e",
+    "success": true,
+    "tables_extracted": 6
+  },
   "documents/2026/abu-dhabi-grand-prix/power-unit-information.pdf": {
     "doc_type": "pu-elements",
     "error": null,
@@ -94258,6 +94278,16 @@
     "source_hash": "sha256:fa6444a30d5827d1be676015a87a4efd277cc7ace178ebb526b088db9745e8d1",
     "success": true,
     "tables_extracted": 6
+  },
+  "documents/2026/abu-dhabi-grand-prix/race-directors-competition-notes.pdf": {
+    "doc_type": "race-director-note",
+    "error": null,
+    "extracted_at": "2026-12-03T15:38:22Z",
+    "images_extracted": 9,
+    "pages": 7,
+    "source_hash": "sha256:409725cb92cde24a4cbe0b1b46b3877e97781f1bf314f98f6c10f976ff4fc5c5",
+    "success": true,
+    "tables_extracted": 0
   },
   "documents/2026/abu-dhabi-grand-prix/timetable-v2.pdf": {
     "doc_type": "timetable",
