@@ -94219,6 +94219,16 @@
     "success": true,
     "tables_extracted": 0
   },
+  "documents/2026/abu-dhabi-grand-prix/car-presentation-submissions.pdf": {
+    "doc_type": "car-presentation",
+    "error": null,
+    "extracted_at": "2026-12-04T10:53:06Z",
+    "images_extracted": 3,
+    "pages": 15,
+    "source_hash": "sha256:032ebdbdae3bed135ab98de31a0f9b63a0b135fdae7c304ba8dca31e3a95a0fc",
+    "success": true,
+    "tables_extracted": 3
+  },
   "documents/2026/abu-dhabi-grand-prix/competition-notes-circuit-map-pit-lane-drawing-emergency-exits-map-and-red-zone.pdf": {
     "doc_type": "circuit-map",
     "error": null,
@@ -94248,6 +94258,46 @@
     "source_hash": "sha256:d77a64170cd31f9c16e65981383fbacde740c661bb2e3141884c7af712783213",
     "success": true,
     "tables_extracted": 8
+  },
+  "documents/2026/abu-dhabi-grand-prix/curfew.pdf": {
+    "doc_type": "curfew",
+    "error": null,
+    "extracted_at": "2026-12-04T10:53:06Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:f680202ec7f5241fe1221379cda06a4ecbeaa98fc13f841e1e25e67533362eb5",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/abu-dhabi-grand-prix/entry-list.pdf": {
+    "doc_type": "entry-list",
+    "error": null,
+    "extracted_at": "2026-12-04T10:53:06Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:07feff9fa990b6cd299434a0da8783b6f3abcfecc617e511c8eaa102259c5ba0",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/abu-dhabi-grand-prix/free-practice-1-classification.pdf": {
+    "doc_type": "classification",
+    "error": null,
+    "extracted_at": "2026-12-04T10:53:07Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:6913c6b81895681205d00d6bd6dce5438710c9ad441bf1888d4c8288e03827e9",
+    "success": true,
+    "tables_extracted": 1
+  },
+  "documents/2026/abu-dhabi-grand-prix/infringement-car-27-pit-lane-speeding.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-12-04T10:53:08Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:74039a75afdfeac644af6270a218cc87197d904c74a7ae5563d34b0bec26030f",
+    "success": true,
+    "tables_extracted": 0
   },
   "documents/2026/abu-dhabi-grand-prix/post-race-checks-on-car-numbers-27-and-05-2026-qatar-gp.pdf": {
     "doc_type": "post-race-checks",
@@ -94296,6 +94346,16 @@
     "images_extracted": 9,
     "pages": 7,
     "source_hash": "sha256:409725cb92cde24a4cbe0b1b46b3877e97781f1bf314f98f6c10f976ff4fc5c5",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/abu-dhabi-grand-prix/self-scrutineering.pdf": {
+    "doc_type": "scrutineering",
+    "error": null,
+    "extracted_at": "2026-12-04T10:53:08Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:c4c455acd9eaf7ca20db40222e144f59fabab2ece7df2e39be8b54205b5b5f50",
     "success": true,
     "tables_extracted": 0
   },

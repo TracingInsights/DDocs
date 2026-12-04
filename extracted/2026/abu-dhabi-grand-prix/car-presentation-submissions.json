@@ -1,0 +1,110 @@
+{
+  "category": null,
+  "date": "2026-12-04",
+  "doc_number": "14",
+  "doc_type": "car-presentation",
+  "event_name": "Abu Dhabi Grand Prix",
+  "event_slug": "abu-dhabi-grand-prix",
+  "extracted_at": "2026-12-04T10:53:06Z",
+  "from": "The FIA Formula 1 Media Delegate",
+  "images": [
+    {
+      "bbox": [
+        0.0,
+        0.0,
+        841.92,
+        595.32
+      ],
+      "deduplicated": false,
+      "display_height": 595.32,
+      "display_width": 841.92,
+      "height": 1191,
+      "page": 4,
+      "path": "images/car-presentation-submissions_p4_page.png",
+      "render_scale": 2.0,
+      "rendered_page": true,
+      "sha256": "2c5301781f1586461323f3c96759f612b711be1d0a8a42fff08a4f69cf293325",
+      "width": 1684
+    },
+    {
+      "bbox": [
+        0.0,
+        0.0,
+        841.92,
+        595.32
+      ],
+      "deduplicated": false,
+      "display_height": 595.32,
+      "display_width": 841.92,
+      "height": 1191,
+      "page": 6,
+      "path": "images/car-presentation-submissions_p6_page.png",
+      "render_scale": 2.0,
+      "rendered_page": true,
+      "sha256": "b9c61da91e58804746982238200374b9ae7152e96bf34a60938350c903dedb0c",
+      "width": 1684
+    },
+    {
+      "bbox": [
+        0.0,
+        0.0,
+        841.92,
+        595.32
+      ],
+      "deduplicated": false,
+      "display_height": 595.32,
+      "display_width": 841.92,
+      "height": 1191,
+      "page": 13,
+      "path": "images/car-presentation-submissions_p13_page.png",
+      "render_scale": 2.0,
+      "rendered_page": true,
+      "sha256": "833ef07112a65a170f2621a76776ab2c432d6d487861fa447724cdcfeb9c353c",
+      "width": 1684
+    }
+  ],
+  "images_extracted": 3,
+  "pages": 15,
+  "source_hash": "sha256:032ebdbdae3bed135ab98de31a0f9b63a0b135fdae7c304ba8dca31e3a95a0fc",
+  "source_pdf": "documents/2026/abu-dhabi-grand-prix/car-presentation-submissions.pdf",
+  "tables": [
+    {
+      "bbox": [
+        72.32,
+        145.9,
+        769.24,
+        228.44
+      ],
+      "columns": 5,
+      "page": 3,
+      "rows": 2
+    },
+    {
+      "bbox": [
+        72.6,
+        146.08,
+        769.42,
+        248.48
+      ],
+      "columns": 5,
+      "page": 5,
+      "rows": 2
+    },
+    {
+      "bbox": [
+        72.6,
+        146.26,
+        769.44,
+        234.2
+      ],
+      "columns": 5,
+      "page": 12,
+      "rows": 2
+    }
+  ],
+  "tables_extracted": 3,
+  "time": "10:50",
+  "title": "Car Presentation Submissions",
+  "to": "All Teams, All Officials",
+  "year": 2026
+}
