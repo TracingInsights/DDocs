@@ -94279,6 +94279,16 @@
     "success": true,
     "tables_extracted": 0
   },
+  "documents/2026/abu-dhabi-grand-prix/fp1-and-fp2-scrutineering.pdf": {
+    "doc_type": "scrutineering",
+    "error": null,
+    "extracted_at": "2026-12-05T07:52:54Z",
+    "images_extracted": 0,
+    "pages": 4,
+    "source_hash": "sha256:2f9abdcb8cc77cd01b2d531432568d464d4b8363b055936f0d5cfe29ba0bd1fa",
+    "success": true,
+    "tables_extracted": 0
+  },
   "documents/2026/abu-dhabi-grand-prix/free-practice-1-classification.pdf": {
     "doc_type": "classification",
     "error": null,
@@ -94288,6 +94298,36 @@
     "source_hash": "sha256:6913c6b81895681205d00d6bd6dce5438710c9ad441bf1888d4c8288e03827e9",
     "success": true,
     "tables_extracted": 1
+  },
+  "documents/2026/abu-dhabi-grand-prix/free-practice-2-classification.pdf": {
+    "doc_type": "classification",
+    "error": null,
+    "extracted_at": "2026-12-05T07:52:55Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:3cb26ab5bf40a1973a9b63195e0e9ca22d68e24ff077b88446616b49b90f3fc1",
+    "success": true,
+    "tables_extracted": 1
+  },
+  "documents/2026/abu-dhabi-grand-prix/infringement-car-10-unnecessarily-impeding-of-car-27.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-12-05T07:52:56Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:8cc253df77c11ec31ac3c64e703688bf19b0b236c6815d1dec20463c50a7808f",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/abu-dhabi-grand-prix/infringement-car-18-unnecessarily-impeding-of-car-81.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-12-05T07:52:56Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:85dde71251a4972ddba50068349f357a846ee35d2c15913e8e65b4560a3a5b68",
+    "success": true,
+    "tables_extracted": 0
   },
   "documents/2026/abu-dhabi-grand-prix/infringement-car-27-pit-lane-speeding.pdf": {
     "doc_type": "infringement",
@@ -94308,6 +94348,36 @@
     "source_hash": "sha256:095dca034f71526b081a9742b8e8af68d3437459e15883914f1c4991c0c6e011",
     "success": true,
     "tables_extracted": 2
+  },
+  "documents/2026/abu-dhabi-grand-prix/infringement-free-practice-2-deleted-lap-times-double-yellow-flags.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-12-05T07:52:57Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:5b6da6961c238542acc1b12afaa7bf71bceae8a84857e45f3b6b212dbd690d9b",
+    "success": true,
+    "tables_extracted": 1
+  },
+  "documents/2026/abu-dhabi-grand-prix/infringement-free-practice-2-deleted-lap-times.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-12-05T07:52:57Z",
+    "images_extracted": 0,
+    "pages": 5,
+    "source_hash": "sha256:0918af8f992fbc58c0cfd95ca851182e908e97bef5beb0f9971fdc75600f9504",
+    "success": true,
+    "tables_extracted": 3
+  },
+  "documents/2026/abu-dhabi-grand-prix/post-qualifying-procedure.pdf": {
+    "doc_type": "procedure",
+    "error": null,
+    "extracted_at": "2026-12-05T07:52:58Z",
+    "images_extracted": 1,
+    "pages": 4,
+    "source_hash": "sha256:bac2ba99b37bc195309825dad78bd227ecccbe8d92214cea9166607e05acf2c7",
+    "success": true,
+    "tables_extracted": 1
   },
   "documents/2026/abu-dhabi-grand-prix/post-race-checks-on-car-numbers-27-and-05-2026-qatar-gp.pdf": {
     "doc_type": "post-race-checks",
@@ -94349,6 +94419,16 @@
     "success": true,
     "tables_extracted": 0
   },
+  "documents/2026/abu-dhabi-grand-prix/race-director-notes-sc2-sc1-times.pdf": {
+    "doc_type": "race-director-note",
+    "error": null,
+    "extracted_at": "2026-12-05T07:52:58Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:6ac83be0c71466c9894ce126724ea3aef4664154d76db4f9395616f5d9918d34",
+    "success": true,
+    "tables_extracted": 0
+  },
   "documents/2026/abu-dhabi-grand-prix/race-directors-competition-notes.pdf": {
     "doc_type": "race-director-note",
     "error": null,
@@ -94376,6 +94456,36 @@
     "images_extracted": 0,
     "pages": 1,
     "source_hash": "sha256:8189c0b718ad65ae4754c175430f2e094bacb55dcb598c48f7f75e2e65217be3",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/abu-dhabi-grand-prix/summons-car-18-alleged-impeding-of-car-81.pdf": {
+    "doc_type": "summons",
+    "error": null,
+    "extracted_at": "2026-12-05T07:52:58Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:aa7369ba79772b3e46a95e117ba7711d7531fce95c83024daa008e7c4a47c79f",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/abu-dhabi-grand-prix/summons-car-27-alleged-impeding-by-car-10.pdf": {
+    "doc_type": "summons",
+    "error": null,
+    "extracted_at": "2026-12-05T07:52:58Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:89c1f3f16db12cfda05b94ae8f34d1e738db9e04c1b3f98193101e986ea64da2",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/abu-dhabi-grand-prix/summons-car-81-alleged-impeding-by-car-18.pdf": {
+    "doc_type": "summons",
+    "error": null,
+    "extracted_at": "2026-12-05T07:52:58Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:920c8c82554a21e5f2655ee6b9d7d207b8cffe13bb74e9f9d43e76a69cb25c33",
     "success": true,
     "tables_extracted": 0
   },

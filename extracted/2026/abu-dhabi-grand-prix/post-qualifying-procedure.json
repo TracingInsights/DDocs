@@ -1,0 +1,52 @@
+{
+  "category": null,
+  "date": "2026-12-05",
+  "doc_number": "29",
+  "doc_type": "procedure",
+  "event_name": "Abu Dhabi Grand Prix",
+  "event_slug": "abu-dhabi-grand-prix",
+  "extracted_at": "2026-12-05T07:52:58Z",
+  "from": "The FIA Formula 1 Media Delegate",
+  "images": [
+    {
+      "bbox": [
+        0.0,
+        0.0,
+        841.68,
+        595.44
+      ],
+      "deduplicated": false,
+      "display_height": 595.44,
+      "display_width": 841.68,
+      "height": 1191,
+      "page": 4,
+      "path": "images/post-qualifying-procedure_p4_page.png",
+      "render_scale": 2.0,
+      "rendered_page": true,
+      "sha256": "4c071e43c2e61bc8040f853b0d4c218d8494b272bb359b61fa857700f170dd3e",
+      "width": 1684
+    }
+  ],
+  "images_extracted": 1,
+  "pages": 4,
+  "source_hash": "sha256:bac2ba99b37bc195309825dad78bd227ecccbe8d92214cea9166607e05acf2c7",
+  "source_pdf": "documents/2026/abu-dhabi-grand-prix/post-qualifying-procedure.pdf",
+  "tables": [
+    {
+      "bbox": [
+        116.2,
+        114.83,
+        692.09,
+        384.36
+      ],
+      "columns": 5,
+      "page": 4,
+      "rows": 2
+    }
+  ],
+  "tables_extracted": 1,
+  "time": "11:44",
+  "title": "Post Qualifying Procedure",
+  "to": "All Teams, All Officials",
+  "year": 2026
+}
