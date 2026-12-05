@@ -94259,6 +94259,16 @@
     "success": true,
     "tables_extracted": 8
   },
+  "documents/2026/abu-dhabi-grand-prix/covers-on-time.pdf": {
+    "doc_type": "other",
+    "error": null,
+    "extracted_at": "2026-12-05T18:42:46Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:2808ee2b8c57cb2a07691b2f35dd754c60dd73bd152c5838e6925123e5546a81",
+    "success": true,
+    "tables_extracted": 0
+  },
   "documents/2026/abu-dhabi-grand-prix/curfew-period-3.pdf": {
     "doc_type": "curfew",
     "error": null,
@@ -94279,6 +94289,16 @@
     "success": true,
     "tables_extracted": 0
   },
+  "documents/2026/abu-dhabi-grand-prix/decision-qualifying-sc2-sc1-times.pdf": {
+    "doc_type": "decision",
+    "error": null,
+    "extracted_at": "2026-12-05T18:42:46Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:4f5ba6d252b01c96dfb254c3e26a13560c3d8ce429a1a8427db6b0f03313c107",
+    "success": true,
+    "tables_extracted": 1
+  },
   "documents/2026/abu-dhabi-grand-prix/entry-list.pdf": {
     "doc_type": "entry-list",
     "error": null,
@@ -94289,6 +94309,16 @@
     "success": true,
     "tables_extracted": 0
   },
+  "documents/2026/abu-dhabi-grand-prix/final-qualifying-classification.pdf": {
+    "doc_type": "classification",
+    "error": null,
+    "extracted_at": "2026-12-05T18:42:47Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:511df179cf4c4621fea83f6aa0362491eadc14642495673d14f883358e3b77d6",
+    "success": true,
+    "tables_extracted": 1
+  },
   "documents/2026/abu-dhabi-grand-prix/fp1-and-fp2-scrutineering.pdf": {
     "doc_type": "scrutineering",
     "error": null,
@@ -94296,6 +94326,16 @@
     "images_extracted": 0,
     "pages": 4,
     "source_hash": "sha256:2f9abdcb8cc77cd01b2d531432568d464d4b8363b055936f0d5cfe29ba0bd1fa",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/abu-dhabi-grand-prix/fp3-and-qualifying-scrutineering.pdf": {
+    "doc_type": "scrutineering",
+    "error": null,
+    "extracted_at": "2026-12-05T18:42:48Z",
+    "images_extracted": 0,
+    "pages": 6,
+    "source_hash": "sha256:c56edbbef8dae2328bbac713277225dd890e6a0f86442131b06ef34d0b2661dd",
     "success": true,
     "tables_extracted": 0
   },
@@ -94359,6 +94399,16 @@
     "success": true,
     "tables_extracted": 0
   },
+  "documents/2026/abu-dhabi-grand-prix/infringement-car-87-unsafe-release.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-12-05T18:42:48Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:c517566f8c6128ebfc3fb0deaace083a531e96d0917da004ef1e659598800cb1",
+    "success": true,
+    "tables_extracted": 0
+  },
   "documents/2026/abu-dhabi-grand-prix/infringement-free-practice-1-deleted-lap-times.pdf": {
     "doc_type": "infringement",
     "error": null,
@@ -94409,6 +94459,16 @@
     "success": true,
     "tables_extracted": 2
   },
+  "documents/2026/abu-dhabi-grand-prix/infringement-qualifying-deleted-lap-times.pdf": {
+    "doc_type": "infringement",
+    "error": null,
+    "extracted_at": "2026-12-05T18:42:49Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:92f5306ae3b35d82e2a322d349ee538b7fa3d6888110a2a2ae633bd609377644",
+    "success": true,
+    "tables_extracted": 1
+  },
   "documents/2026/abu-dhabi-grand-prix/post-qualifying-procedure.pdf": {
     "doc_type": "procedure",
     "error": null,
@@ -94448,6 +94508,26 @@
     "source_hash": "sha256:fa6444a30d5827d1be676015a87a4efd277cc7ace178ebb526b088db9745e8d1",
     "success": true,
     "tables_extracted": 6
+  },
+  "documents/2026/abu-dhabi-grand-prix/provisional-qualifying-classification.pdf": {
+    "doc_type": "classification",
+    "error": null,
+    "extracted_at": "2026-12-05T18:42:50Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:3cc9ae6fa11f5309fdd50c3ba290f1b9c7167657f1b9511c62e73c6772951cb7",
+    "success": true,
+    "tables_extracted": 1
+  },
+  "documents/2026/abu-dhabi-grand-prix/provisional-starting-grid.pdf": {
+    "doc_type": "starting-grid",
+    "error": null,
+    "extracted_at": "2026-12-05T18:42:52Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:56174ddb7f724836bcbb48787455ac34dae047ce584f6c5136c158e44ef76896",
+    "success": true,
+    "tables_extracted": 0
   },
   "documents/2026/abu-dhabi-grand-prix/pu-elements-used-per-driver-up-to-now.pdf": {
     "doc_type": "pu-elements",
