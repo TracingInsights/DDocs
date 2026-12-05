@@ -94259,6 +94259,16 @@
     "success": true,
     "tables_extracted": 8
   },
+  "documents/2026/abu-dhabi-grand-prix/curfew-period-3.pdf": {
+    "doc_type": "curfew",
+    "error": null,
+    "extracted_at": "2026-12-05T11:53:02Z",
+    "images_extracted": 0,
+    "pages": 1,
+    "source_hash": "sha256:ab7918989719061e6cc5cf2ae8f1d080d26293fbd719282ba17dc751f93f0892",
+    "success": true,
+    "tables_extracted": 0
+  },
   "documents/2026/abu-dhabi-grand-prix/curfew.pdf": {
     "doc_type": "curfew",
     "error": null,
@@ -94306,6 +94316,16 @@
     "images_extracted": 0,
     "pages": 2,
     "source_hash": "sha256:3cb26ab5bf40a1973a9b63195e0e9ca22d68e24ff077b88446616b49b90f3fc1",
+    "success": true,
+    "tables_extracted": 1
+  },
+  "documents/2026/abu-dhabi-grand-prix/free-practice-3-classification.pdf": {
+    "doc_type": "classification",
+    "error": null,
+    "extracted_at": "2026-12-05T11:53:02Z",
+    "images_extracted": 0,
+    "pages": 2,
+    "source_hash": "sha256:9b7a04098b29bd13a9908e6e5978e261475501fdc73e35fd2789667262c6638d",
     "success": true,
     "tables_extracted": 1
   },
@@ -94426,6 +94446,16 @@
     "images_extracted": 0,
     "pages": 1,
     "source_hash": "sha256:6ac83be0c71466c9894ce126724ea3aef4664154d76db4f9395616f5d9918d34",
+    "success": true,
+    "tables_extracted": 0
+  },
+  "documents/2026/abu-dhabi-grand-prix/race-directors-competition-notes-v2.pdf": {
+    "doc_type": "race-director-note",
+    "error": null,
+    "extracted_at": "2026-12-05T11:53:04Z",
+    "images_extracted": 9,
+    "pages": 7,
+    "source_hash": "sha256:76732484056d5ddaef21389f1f6e001dbc9f3b6d3f40739897c8c0da8b03f6c1",
     "success": true,
     "tables_extracted": 0
   },
