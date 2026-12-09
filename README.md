@@ -78,6 +78,21 @@ Outputs are written under `extracted/{year}/{event}/`:
 - `images/` contains non-header images. FIA banner/logo images are skipped with a position and width heuristic.
 - `extracted/manifest.json` tracks source hashes, success/failure state, page counts, image counts, and table counts for incremental reruns.
 
+## Penalty Points
+
+`penalty_points.py` runs after every extraction and writes `penalty-points/penalty_points.json`: every driver who
+holds Super Licence penalty points that have not expired, with each incident's points, expiry date (12 months after
+the incident), Grand Prix and reason. It reads the extracted stewards' decisions of the current and previous season,
+takes points written as words from the decision text when the extractor missed them, drops points that a right of
+review removed, and counts a re-issued or corrected decision once. `penalty-points/validation.json` checks every
+decision that states the driver's 12-month total against the running total computed from the decisions.
+
+```bash
+https://cdn.jsdelivr.net/gh/TracingInsights/DDocs@latest/penalty-points/penalty_points.json
+
+uv run python penalty_points.py --today 2026-12-09   # as of a given day
+```
+
 ## Manual Usage
 
 ```bash

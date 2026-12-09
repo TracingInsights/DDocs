@@ -41,6 +41,8 @@ jobs:
             extracted/manifest.json
             regs/manifest.json
             regs_scraper.py
+            penalty_points.py
+            penalty-points/
           sparse-checkout-cone-mode: false
       - name: Install uv
         uses: astral-sh/setup-uv@v7
@@ -80,6 +82,15 @@ jobs:
         id: extract_regs
         if: always()
         run: uv run --frozen python extract.py --documents-dir regs --limit 200
+      - name: Build penalty points
+        # Drivers' current penalty points from the extracted decisions of this
+        # season and the last (penalty_points.py). Never blocks the documents commit.
+        if: always()
+        continue-on-error: true
+        run: |
+          YEAR=$(date -u +%Y)
+          git sparse-checkout add "extracted/${YEAR}/" "extracted/$((YEAR - 1))/"
+          uv run --frozen python penalty_points.py
       - name: Check if any scraper succeeded
         run: |
           if [[ "${{ steps.scrape.outcome }}" == "failure" ]] && [[ "${{ steps.scrape_transcripts.outcome }}" == "failure" ]] && [[ "${{ steps.scrape_regs.outcome }}" == "failure" ]]; then
@@ -93,7 +104,7 @@ jobs:
           git sparse-checkout disable
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add documents/ classification/ extracted/ regs/
+          git add documents/ classification/ extracted/ regs/ penalty-points/
           if git diff --cached --quiet; then
             echo "No new documents to commit."
             echo "has_changes=false" >> $GITHUB_OUTPUT
