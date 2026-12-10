@@ -1,0 +1,61 @@
+{
+  "category": "general",
+  "date": null,
+  "doc_number": null,
+  "doc_type": "other",
+  "event_name": null,
+  "event_slug": null,
+  "extracted_at": "2026-12-10T22:34:38Z",
+  "from": null,
+  "images": [
+    {
+      "bbox": [
+        507.96,
+        33.36,
+        568.08,
+        62.04
+      ],
+      "deduplicated": false,
+      "display_height": 28.68,
+      "display_width": 60.12,
+      "height": 120,
+      "page": 1,
+      "path": "images/fia-2027-f1-regulations-section-d-financial-f1-teams-iss-01-2026-12-10_p1_img1.png",
+      "sha256": "b245aeed72f91d61f261d1fd7200467a46a8bc225748fa1a16a96addb79444cc",
+      "width": 251
+    }
+  ],
+  "images_extracted": 1,
+  "pages": 67,
+  "source_hash": "sha256:6afd388b96891f71c5fa6afdff602dd43c608b515fff46f1908fe9217eaeb9df",
+  "source_pdf": "regs/2027/general/fia-2027-f1-regulations-section-d-financial-f1-teams-iss-01-2026-12-10.pdf",
+  "tables": [
+    {
+      "bbox": [
+        127.76,
+        445.8,
+        467.56,
+        523.95
+      ],
+      "columns": 7,
+      "page": 8,
+      "rows": 3
+    },
+    {
+      "bbox": [
+        74.45,
+        77.86,
+        520.87,
+        131.04
+      ],
+      "columns": 4,
+      "page": 54,
+      "rows": 2
+    }
+  ],
+  "tables_extracted": 2,
+  "time": null,
+  "title": "Fia 2027 F1 Regulations Section D Financial F1 Teams Iss 01 2026 12 10",
+  "to": "F1 TEAMS 35",
+  "year": 2027
+}

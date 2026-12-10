@@ -1,0 +1,127 @@
+{
+  "category": "general",
+  "date": null,
+  "doc_number": null,
+  "doc_type": "other",
+  "event_name": null,
+  "event_slug": null,
+  "extracted_at": "2026-12-10T22:35:01Z",
+  "from": null,
+  "images": [
+    {
+      "bbox": [
+        506.88,
+        21.36,
+        568.08,
+        51.12
+      ],
+      "deduplicated": true,
+      "display_height": 29.76,
+      "display_width": 61.2,
+      "height": 124,
+      "page": 1,
+      "path": "images/fia-2027-f1-regulations-section-a-general-provisions-iss-01-2026-12-10_p1_img1.png",
+      "sha256": "4bac302e0a80d4739b64fb622d46012a8c58853fe5cb4d5fe85433c72e861c09",
+      "width": 255
+    }
+  ],
+  "images_extracted": 1,
+  "pages": 71,
+  "source_hash": "sha256:c0192c067f7f5b47dc37e3c1de28598f93151487a73cdfaf4dadc73342d97ed8",
+  "source_pdf": "regs/2027/general/fia-2027-f1-regulations-section-f-operational-iss-02-2026-12-10.pdf",
+  "tables": [
+    {
+      "bbox": [
+        92.79,
+        125.21,
+        260.47,
+        257.69
+      ],
+      "columns": 3,
+      "page": 17,
+      "rows": 4
+    },
+    {
+      "bbox": [
+        291.1,
+        125.21,
+        518.24,
+        220.79
+      ],
+      "columns": 3,
+      "page": 17,
+      "rows": 3
+    },
+    {
+      "bbox": [
+        92.79,
+        281.88,
+        509.51,
+        401.49
+      ],
+      "columns": 12,
+      "page": 17,
+      "rows": 3
+    },
+    {
+      "bbox": [
+        98.91,
+        343.09,
+        551.14,
+        402.3
+      ],
+      "columns": 10,
+      "page": 25,
+      "rows": 3
+    },
+    {
+      "bbox": [
+        98.91,
+        470.08,
+        551.14,
+        545.24
+      ],
+      "columns": 7,
+      "page": 25,
+      "rows": 4
+    },
+    {
+      "bbox": [
+        92.34,
+        234.06,
+        552.42,
+        296.76
+      ],
+      "columns": 5,
+      "page": 67,
+      "rows": 2
+    },
+    {
+      "bbox": [
+        92.34,
+        379.32,
+        552.42,
+        454.8
+      ],
+      "columns": 13,
+      "page": 67,
+      "rows": 3
+    },
+    {
+      "bbox": [
+        92.19,
+        166.44,
+        554.85,
+        223.68
+      ],
+      "columns": 6,
+      "page": 69,
+      "rows": 3
+    }
+  ],
+  "tables_extracted": 8,
+  "time": null,
+  "title": "Fia 2027 F1 Regulations Section F Operational Iss 02 2026 12 10",
+  "to": "SECTION F FOR SUBSEQUENT YEARS 47 Changes for 2028 47 Changes for 2029 71",
+  "year": 2027
+}

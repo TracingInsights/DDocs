@@ -94332,20 +94332,20 @@
   "documents/2026/abu-dhabi-grand-prix/doc-65-summons-car-1-right-of-review-document-62.pdf": {
     "doc_type": "summons",
     "error": null,
-    "extracted_at": "2026-12-09T17:22:45Z",
+    "extracted_at": "2026-12-10T22:33:00Z",
     "images_extracted": 0,
     "pages": 1,
-    "source_hash": "sha256:24c26fe11eb71c0a2d1e16069ac22e1367e0fb6fa683996fe5e75f9462e33f22",
+    "source_hash": "sha256:6b00c69ccd8794528f456eeae17b243015dcfec9e0db556aa264426049c3ab80",
     "success": true,
     "tables_extracted": 0
   },
   "documents/2026/abu-dhabi-grand-prix/doc-66-summons-fia-right-of-review-document-62.pdf": {
     "doc_type": "summons",
     "error": null,
-    "extracted_at": "2026-12-09T20:51:06Z",
+    "extracted_at": "2026-12-10T22:33:00Z",
     "images_extracted": 0,
     "pages": 1,
-    "source_hash": "sha256:eb60150b17c7acc040f8665e7450dfb5326d7d21e3049f6614b05d2a35fe0d79",
+    "source_hash": "sha256:68ebf4460fde83ab771d6f1a78c91ba42910588922a13429de8da886a5928809",
     "success": true,
     "tables_extracted": 0
   },
@@ -108779,6 +108779,16 @@
     "success": true,
     "tables_extracted": 6
   },
+  "regs/2027/general/fia-2027-f1-regulations-section-a-general-provisions-iss-01-2026-12-10.pdf": {
+    "doc_type": "other",
+    "error": null,
+    "extracted_at": "2026-12-10T22:33:08Z",
+    "images_extracted": 1,
+    "pages": 88,
+    "source_hash": "sha256:1bc38b2fe34f28e6c0a10a2836c6edefcdb1f302dac2f739836ee0f17ad4adef",
+    "success": true,
+    "tables_extracted": 6
+  },
   "regs/2027/general/fia-2027-f1-regulations-section-b-sporting-iss-01-2026-10-19.pdf": {
     "doc_type": "other",
     "error": null,
@@ -108786,6 +108796,16 @@
     "images_extracted": 0,
     "pages": 103,
     "source_hash": "sha256:ac5466768880f618eef1c70957f6c7376eb15fb70771e643f83ac41b2e878e2f",
+    "success": true,
+    "tables_extracted": 6
+  },
+  "regs/2027/general/fia-2027-f1-regulations-section-b-sporting-iss-02-2026-12-10.pdf": {
+    "doc_type": "other",
+    "error": null,
+    "extracted_at": "2026-12-10T22:33:25Z",
+    "images_extracted": 1,
+    "pages": 95,
+    "source_hash": "sha256:7edc01478145f0adf4253ff71dbc99afd8fab6aa3c0e624abc993a084f9f24e1",
     "success": true,
     "tables_extracted": 6
   },
@@ -108809,6 +108829,16 @@
     "success": true,
     "tables_extracted": 42
   },
+  "regs/2027/general/fia-2027-f1-regulations-section-c-technical-iss-05-2026-12-10.pdf": {
+    "doc_type": "other",
+    "error": null,
+    "extracted_at": "2026-12-10T22:34:05Z",
+    "images_extracted": 9,
+    "pages": 285,
+    "source_hash": "sha256:743229adff261fc96707f196f7900bc4fcded8327381d6146704261f26f4afb9",
+    "success": true,
+    "tables_extracted": 42
+  },
   "regs/2027/general/fia-2027-f1-regulations-section-c-technical-iss-2-2026-08-05.pdf": {
     "doc_type": "other",
     "error": null,
@@ -108829,6 +108859,26 @@
     "success": true,
     "tables_extracted": 45
   },
+  "regs/2027/general/fia-2027-f1-regulations-section-d-financial-f1-teams-iss-01-2026-12-10.pdf": {
+    "doc_type": "other",
+    "error": null,
+    "extracted_at": "2026-12-10T22:34:38Z",
+    "images_extracted": 1,
+    "pages": 67,
+    "source_hash": "sha256:6afd388b96891f71c5fa6afdff602dd43c608b515fff46f1908fe9217eaeb9df",
+    "success": true,
+    "tables_extracted": 2
+  },
+  "regs/2027/general/fia-2027-f1-regulations-section-e-financial-pu-manufacturers-iss-01-2026-12-10.pdf": {
+    "doc_type": "other",
+    "error": null,
+    "extracted_at": "2026-12-10T22:34:48Z",
+    "images_extracted": 1,
+    "pages": 61,
+    "source_hash": "sha256:718902a77c44abf6a240a56c040c1db3fa0a816b4f45599c4ee8fc80def0f958",
+    "success": true,
+    "tables_extracted": 6
+  },
   "regs/2027/general/fia-2027-f1-regulations-section-f-operational-iss-01-2026-10-19.pdf": {
     "doc_type": "other",
     "error": null,
@@ -108838,5 +108888,15 @@
     "source_hash": "sha256:0c4bca0fa2abab55692d0252c0dfecb3265694c866ee9e4aa95d87c4e10669d5",
     "success": true,
     "tables_extracted": 5
+  },
+  "regs/2027/general/fia-2027-f1-regulations-section-f-operational-iss-02-2026-12-10.pdf": {
+    "doc_type": "other",
+    "error": null,
+    "extracted_at": "2026-12-10T22:35:01Z",
+    "images_extracted": 1,
+    "pages": 71,
+    "source_hash": "sha256:c0192c067f7f5b47dc37e3c1de28598f93151487a73cdfaf4dadc73342d97ed8",
+    "success": true,
+    "tables_extracted": 8
   }
 }

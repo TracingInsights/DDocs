@@ -1,0 +1,105 @@
+{
+  "category": "general",
+  "date": null,
+  "doc_number": null,
+  "doc_type": "other",
+  "event_name": null,
+  "event_slug": null,
+  "extracted_at": "2026-12-10T22:33:08Z",
+  "from": null,
+  "images": [
+    {
+      "bbox": [
+        506.88,
+        21.36,
+        568.08,
+        51.0
+      ],
+      "deduplicated": false,
+      "display_height": 29.64,
+      "display_width": 61.2,
+      "height": 124,
+      "page": 1,
+      "path": "images/fia-2027-f1-regulations-section-a-general-provisions-iss-01-2026-12-10_p1_img1.png",
+      "sha256": "4bac302e0a80d4739b64fb622d46012a8c58853fe5cb4d5fe85433c72e861c09",
+      "width": 255
+    }
+  ],
+  "images_extracted": 1,
+  "pages": 88,
+  "source_hash": "sha256:1bc38b2fe34f28e6c0a10a2836c6edefcdb1f302dac2f739836ee0f17ad4adef",
+  "source_pdf": "regs/2027/general/fia-2027-f1-regulations-section-a-general-provisions-iss-01-2026-12-10.pdf",
+  "tables": [
+    {
+      "bbox": [
+        177.62,
+        200.83,
+        417.55,
+        416.95
+      ],
+      "columns": 9,
+      "page": 10,
+      "rows": 13
+    },
+    {
+      "bbox": [
+        234.39,
+        620.85,
+        361.13,
+        766.68
+      ],
+      "columns": 3,
+      "page": 10,
+      "rows": 7
+    },
+    {
+      "bbox": [
+        67.59,
+        371.92,
+        527.73,
+        725.76
+      ],
+      "columns": 6,
+      "page": 57,
+      "rows": 8
+    },
+    {
+      "bbox": [
+        28.32,
+        345.84,
+        567.12,
+        525.84
+      ],
+      "columns": 7,
+      "page": 73,
+      "rows": 12
+    },
+    {
+      "bbox": [
+        28.32,
+        555.36,
+        567.12,
+        759.24
+      ],
+      "columns": 7,
+      "page": 73,
+      "rows": 12
+    },
+    {
+      "bbox": [
+        92.47,
+        450.2,
+        552.82,
+        548.91
+      ],
+      "columns": 7,
+      "page": 85,
+      "rows": 5
+    }
+  ],
+  "tables_extracted": 6,
+  "time": null,
+  "title": "Fia 2027 F1 Regulations Section A General Provisions Iss 01 2026 12 10",
+  "to": "ELECTRONIC DEVICES (\"DEMANDS\") 58",
+  "year": 2027
+}

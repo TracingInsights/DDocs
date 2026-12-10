@@ -1,0 +1,105 @@
+{
+  "category": "general",
+  "date": null,
+  "doc_number": null,
+  "doc_type": "other",
+  "event_name": null,
+  "event_slug": null,
+  "extracted_at": "2026-12-10T22:34:48Z",
+  "from": null,
+  "images": [
+    {
+      "bbox": [
+        507.96,
+        33.36,
+        568.08,
+        62.04
+      ],
+      "deduplicated": true,
+      "display_height": 28.68,
+      "display_width": 60.12,
+      "height": 120,
+      "page": 1,
+      "path": "images/fia-2027-f1-regulations-section-d-financial-f1-teams-iss-01-2026-12-10_p1_img1.png",
+      "sha256": "b245aeed72f91d61f261d1fd7200467a46a8bc225748fa1a16a96addb79444cc",
+      "width": 251
+    }
+  ],
+  "images_extracted": 1,
+  "pages": 61,
+  "source_hash": "sha256:718902a77c44abf6a240a56c040c1db3fa0a816b4f45599c4ee8fc80def0f958",
+  "source_pdf": "regs/2027/general/fia-2027-f1-regulations-section-e-financial-pu-manufacturers-iss-01-2026-12-10.pdf",
+  "tables": [
+    {
+      "bbox": [
+        127.76,
+        77.84,
+        467.56,
+        134.91
+      ],
+      "columns": 8,
+      "page": 6,
+      "rows": 2
+    },
+    {
+      "bbox": [
+        70.88,
+        672.35,
+        552.4,
+        745.09
+      ],
+      "columns": 8,
+      "page": 17,
+      "rows": 2
+    },
+    {
+      "bbox": [
+        70.88,
+        228.83,
+        552.4,
+        300.11
+      ],
+      "columns": 8,
+      "page": 18,
+      "rows": 2
+    },
+    {
+      "bbox": [
+        99.38,
+        578.1,
+        535.75,
+        617.88
+      ],
+      "columns": 6,
+      "page": 48,
+      "rows": 2
+    },
+    {
+      "bbox": [
+        42.84,
+        114.96,
+        276.48,
+        191.28
+      ],
+      "columns": 2,
+      "page": 60,
+      "rows": 6
+    },
+    {
+      "bbox": [
+        42.84,
+        216.0,
+        531.6,
+        620.64
+      ],
+      "columns": 6,
+      "page": 60,
+      "rows": 22
+    }
+  ],
+  "tables_extracted": 6,
+  "time": null,
+  "title": "Fia 2027 F1 Regulations Section E Financial Pu Manufacturers Iss 01 2026 12 10",
+  "to": null,
+  "year": 2027
+}
