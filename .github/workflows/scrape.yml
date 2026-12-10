@@ -43,6 +43,8 @@ jobs:
             regs_scraper.py
             penalty_points.py
             penalty-points/
+            penalties_dashboard.py
+            penalties/
           sparse-checkout-cone-mode: false
       - name: Install uv
         uses: astral-sh/setup-uv@v7
@@ -91,6 +93,20 @@ jobs:
           YEAR=$(date -u +%Y)
           git sparse-checkout add "extracted/${YEAR}/" "extracted/$((YEAR - 1))/"
           uv run --frozen python penalty_points.py
+      - name: Build penalties dashboard
+        # Every stewards' decision from 2020 on, in the tif1ai penalties dashboard's shape
+        # (penalties_dashboard.py), from the extracted JSON + Markdown of every season since 2020.
+        # Never blocks the documents commit.
+        if: always()
+        continue-on-error: true
+        run: |
+          YEAR=$(date -u +%Y)
+          PATTERNS=()
+          for y in $(seq 2020 "$YEAR"); do
+            PATTERNS+=("/extracted/${y}/**/*.json" "/extracted/${y}/**/*.md")
+          done
+          git sparse-checkout add "${PATTERNS[@]}"
+          uv run --frozen python penalties_dashboard.py
       - name: Check if any scraper succeeded
         run: |
           if [[ "${{ steps.scrape.outcome }}" == "failure" ]] && [[ "${{ steps.scrape_transcripts.outcome }}" == "failure" ]] && [[ "${{ steps.scrape_regs.outcome }}" == "failure" ]]; then
@@ -104,7 +120,7 @@ jobs:
           git sparse-checkout disable
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add documents/ classification/ extracted/ regs/ penalty-points/
+          git add documents/ classification/ extracted/ regs/ penalty-points/ penalties/
           if git diff --cached --quiet; then
             echo "No new documents to commit."
             echo "has_changes=false" >> $GITHUB_OUTPUT

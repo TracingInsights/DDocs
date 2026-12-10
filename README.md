@@ -93,6 +93,23 @@ https://cdn.jsdelivr.net/gh/TracingInsights/DDocs@latest/penalty-points/penalty_
 uv run python penalty_points.py --today 2026-12-09   # as of a given day
 ```
 
+## Penalties Dashboard
+
+`penalties_dashboard.py` runs after every extraction and writes `penalties/f1_penalties.json`: every stewards'
+decision about a car, a driver or a team from 2020 on (season, round, Grand Prix, driver, team, session,
+allegation, outcome, fine, penalty points, time and grid penalties, other cars involved, stewards), in the shape the
+TracingInsights F1 penalties dashboard reads. It parses the extracted decisions' Markdown, numbers each season's
+rounds in calendar order and takes team colours from the committed `penalties/team_colors.json`. The script's
+docstring lists which documents count and the rules for the cases the documents leave open.
+`penalties/validation.json` lists the rows per season and round, the documents left out and why, rows with a blank
+field and anything the script could not parse.
+
+```bash
+https://cdn.jsdelivr.net/gh/TracingInsights/DDocs@latest/penalties/f1_penalties.json
+
+uv run python penalties_dashboard.py   # reads extracted/2020 on, writes penalties/
+```
+
 ## Manual Usage
 
 ```bash
