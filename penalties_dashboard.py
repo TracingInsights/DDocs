@@ -1,5 +1,5 @@
 """The F1 penalties dashboard's decisions file (tif1ai /f1/penalties-dashboard/), generated from the extracted
-stewards' decisions in extracted/<year>/<event>/*.{json,md}, 2020 on.
+stewards' decisions in extracted/<year>/<event>/*.{json,md}, 2018 on.
 
 Writes penalties/f1_penalties.json in the dashboard's shape ({metadata: {total_records, team_colors, lookups},
 data: [...]}, compact, one row per decision and car, sorted by season, round, document number) and
@@ -9,15 +9,20 @@ what could not be parsed, the team check). Team colours come from the committed 
 changes, so a run without new decisions leaves the tree clean. Standard library only, no other repository's files.
 
 Which documents count: files named "decision", "infringement" or "offence" (also "infringment", plurals, "doc-NN-",
-"corrected-" and "replacement-for-document-N-" prefixes) whose body has the "No / Driver ... Competitor ... Session
-... Fact ... Decision" block or a table of cars. A table or "18 - Lance Stroll, 11 - Sergio Perez" gives one row
-per car (a table row's own penalty wins). Left out: summonses, deleted lap times (lists, and decisions whose only
-outcome is a deleted lap time), the multi-car SC2-SC1 times lists, protests, right-of-review and appeal decisions,
-schedule / procedure / permission-to-start / 107 % decisions, and events that are not championship rounds. A
-corrected, updated or replacement copy replaces the copy it corrects ("-1" / "-2" files are separate offences
-unless they share the document number or the text), a decision that names the document it reverses or replaces
-drops that document, and the same PDF filed twice counts once. A penalty a right-of-review decision removes stays,
-noted "Penalty overturned by Right of Review"; a decision about a team with no car named is a team row (no driver).
+"corrected-", "replacement-for-document-N-" and "correction-replaces-document-N-" prefixes) whose body has the "No /
+Driver ... Competitor ... Session ... Fact ... Decision" block, a table of cars, or (one 2018 decision) a table of
+the labels. 2018 file names are first brought to that form: "doc_8_-_2018_austrian_grand_prix_-_offence_-_car_55_…",
+"2018_bahrain_grand_prix_2018_offence_-_…_-_doc_16" and "…_offence_-_car_33_gearbox30" (document number glued on)
+become "offence-car-55-…"; the 2018 Australian GP's "acfrog…" export names count when the text is a decision. A
+table or "18 - Lance Stroll, 11 - Sergio Perez" gives one row per car (a table row's own penalty wins). Left out:
+summonses, deleted lap times (lists, and decisions whose only outcome is a deleted lap time), the multi-car SC2-SC1
+times lists, protests, right-of-review and appeal decisions, schedule / procedure / permission-to-start / 107 %
+decisions, and events that are not championship rounds. A corrected, updated or replacement copy replaces the copy
+it corrects ("-1" / "-2" files are separate offences unless they share the document number or the text; a corrected
+copy replaces only a decision of the same session, and "offence-car-99-correction-…" corrects "offence-car-99-…"), a
+decision that names the document it reverses or replaces drops that document, and the same PDF filed twice counts
+once. A penalty a right-of-review decision removes stays, noted "Penalty overturned by Right of Review"; a decision
+about a team with no car named is a team row (no driver).
 
 Rounds and Grands Prix: an event folder is a championship round unless its name says "test" or it holds no
 classification, starting grid or stewards' decision (the cancelled 2020 Australian GP has only pre-event papers).
@@ -26,7 +31,8 @@ real calendar order; a round DDocs has no folder for keeps its slot (MISSING_EVE
 later rounds keep their real numbers. The Grand Prix is a short name per folder (GP_NAMES), the same across years:
 "Spain" is the Spanish GP wherever it is held (Madrid from 2026), "Barcelona" the Barcelona-Catalunya GP (2026 on).
 
-Fields: driver from the season's car numbers; team in a short form ("Red Bull", "RB" for Racing Bulls / VCARB)
+Fields: driver from the season's car numbers; team in a short form ("Red Bull", "RB" for Racing Bulls / VCARB,
+"Toro Rosso" for Red Bull Toro Rosso Honda, "Force India" for all of 2018, "Sauber" for Alfa Romeo Sauber in 2018)
 from the competitor the decision names; session code (P1-P3, SQ, S, Q, R, Pre-Race); the allegation as one of
 the categories (keyword rules over the title, the fact and the offence); the outcomes in a fixed order and
 vocabulary (incl. "Penalty Lap", 2026 on, and "Community Service"); the fine in euros (the whole amount,
@@ -40,21 +46,26 @@ Rules for the cases the documents leave open:
 1. Power unit elements vs parc ferme: a decision about power unit elements is "New power unit element(s)", also
    when the parts were changed under parc ferme: its fact lists the elements used, or its title names a PU
    element, gearbox or exhaust (a title naming both counts as PU), or its title names neither and its fact does.
-   Every other parc ferme breach is "Changes made under Parc Ferme".
+   Every other parc ferme breach is "Changes made under Parc Ferme" (2019: SECU / brake map parameters, setup,
+   floor changes).
 2. Pit lane: a pit lane decision that names another car (incident involving is not blank) is "Pit Lane Incident";
    every other is "Pit Lane Infringement" (white line, fast lane, equipment, personnel, pit exit light).
 3. Practice start vs the Race Director's instructions: a practice start in the wrong place is "Practice Start
    Infringement", also when the decision cites the event notes or the pit lane rules; any other breach of the
-   Race Director's instructions or event notes is "Failure to follow race director's instructions".
+   Race Director's instructions or event notes is "Failure to follow race director's instructions" (also passing
+   the wrong side of a bollard on the track; at the pit entry it is a "Pit Lane Infringement"). Weighing and FIA
+   scales decisions are "Technical Infringement" unless a rule above matched.
 4. Session: from the decision's Session line, else the extracted field, else the title, else "Pre-Race" for
    media, parade and anthem duties. A few decisions (some power unit changes, team papers) give a time but no
    session: their session stays blank (listed in validation.json) rather than guessed from the clock.
 5. Team: the competitor the decision names. Only when the event's entry list (a line that names the row's
    driver) gives the car a different team does the row take the driver's team from the season's other
    decisions (when the entry list agrees with it, else the entry list's team). A driver's season-long team alone
-   never overrides the competitor line: drivers change seats during a season (validation.json teamCheck).
+   never overrides the competitor line: drivers change seats during a season (validation.json teamCheck). An
+   entry list line's team is the first team name in it, the longer name winning at the same place ("Red Bull
+   Toro Rosso Honda" is Toro Rosso, not Red Bull).
 
-    uv run python penalties_dashboard.py [--extracted-dir extracted] [--out-dir penalties] [--first-year 2020]
+    uv run python penalties_dashboard.py [--extracted-dir extracted] [--out-dir penalties] [--first-year 2018]
 """
 
 from __future__ import annotations
@@ -114,6 +125,7 @@ GP_NAMES = {
     "emilia-romagna-grand-prix": "Imola",
     "formula-1-70th-anniversary-grand-prix": "Anniversary",
     "french-grand-prix": "France",
+    "german-grand-prix": "Germany",
     "hungarian-grand-prix": "Hungary",
     "italian-grand-prix": "Italy",
     "japanese-grand-prix": "Japan",
@@ -139,13 +151,19 @@ GP_NAMES = {
 # Championship rounds DDocs has no folder for (no documents were scraped): they keep their slot in the round order,
 # so the later rounds keep their real numbers. Folder -> the date of the event's first documents.
 MISSING_EVENTS = {2021: {"styrian-grand-prix": "2021-06-24"}}
-# The dashboard's history starts in 2020.
-FIRST_YEAR = 2020
+# The dashboard's history starts in 2018 (the first season DDocs has decisions for).
+FIRST_YEAR = 2018
 
 # Entrant name -> curated short team, most specific first ("Aston Martin Red Bull Racing" is Red Bull,
-# "Alfa Romeo F1 Team Stake" is Alfa Romeo, Racing Bulls is RB as in the curated 2025 rows).
+# "Alfa Romeo F1 Team Stake" is Alfa Romeo, Racing Bulls is RB as in the curated 2025 rows). 2018-2019: "Red Bull
+# Toro Rosso Honda" is Toro Rosso, "Alfa Romeo Sauber F1 Team" (2018) Sauber, and "Racing Point Force India F1 Team"
+# (the 2018 entry from the Belgian GP on) Force India, the constructor's name for all of 2018.
 TEAMS = (
     ("aston martin red bull", "Red Bull"),
+    ("red bull toro rosso", "Toro Rosso"),
+    ("racing point force india", "Force India"),
+    ("force india", "Force India"),
+    ("alfa romeo sauber", "Sauber"),
     ("racing bulls", "RB"),
     ("visa cash app rb", "RB"),
     ("vcarb", "RB"),
@@ -212,6 +230,12 @@ ALLEGATIONS = (
     ),
     (r"parc ferm|perc ferm|park ferm", "Changes made under Parc Ferme"),
     (r"wing assembly|nose assembly", "Changes made under Parc Ferme"),
+    # 2019: parc ferme changes named by the part or setting (SECU / brake map parameters, suspension setup, floor).
+    (
+        r"\bsecu\b|parameters|brake map|set-?up change|changes have been made to the set-?up|change of floor|"
+        r"floor has been changed",
+        "Changes made under Parc Ferme",
+    ),
     (r"speed\w* in the pit|pit ?lane speed|exceeding the pit lane speed|speed limit in the pit", "Pit Lane Speeding"),
     (
         r"unsafe(?:ly)? release|released in an unsafe|release of a car in an unsafe|release from|"
@@ -222,15 +246,18 @@ ALLEGATIONS = (
         r"track limits|without a justifiable reason|multiple times|leaving the track \w+ times",
         "Multiple Track Limits Violations",
     ),
-    (r"(?:re-?join|rejoin)\w*\s+(?:the track\s+)?(?:in an\s+)?unsafe", "Leaving the Track and Rejoining Unsafely"),
-    (r"forc\w+ (?:another (?:driver|car)|car \d+|\w+) off", "Forcing Another Car Off Track"),
+    (r"re[- ]?join\w*\s+(?:the track\s+)?(?:in an\s+)?unsafe", "Leaving the Track and Rejoining Unsafely"),
+    (r"forc\w+ (?:another (?:driver|car)|car \d+|\w+) off|crowd", "Forcing Another Car Off Track"),
     (r"gain\w* (?:a lasting |an )?advantage", "Leaving the Track and Gaining an Advantage"),
-    (r"unsportsman|misconduct", "Unsportsmanlike Behavior"),
+    (r"unsportsman|misconduct|physical contact", "Unsportsmanlike Behavior"),
     (r"unsafe act", "Unsafe Release"),
     (r"(?:start|grid) procedure", "Starting Grid Infringement"),
     (r"steering wheel", "Safety Procedure Infringement"),
     (r"opposite direction|wrong direction", "Dangerous Driving"),
-    (r"fail\w* to serve|not serving|serv\w+ (?:a |the )?(?:time )?penalty", "Failure to Serve Penalty"),
+    (
+        r"fail\w* to serve|not serving|serv\w+ (?:a |the )?(?:time )?penalty|worked on[^.]{0,60}penalty",
+        "Failure to Serve Penalty",
+    ),
     (r"sc2 sc1|sc1 sc2|delta time", "Safety Car Infringement"),
     (r"practice start", "Practice Start Infringement"),
     (
@@ -245,11 +272,14 @@ ALLEGATIONS = (
         r"pit lane infringement|pit stop|crossing the (?:white )?line",
         "Pit Lane Infringement",
     ),
+    # Not passing the bollard as the Race Director's event notes say (2018 Spain, 2019 Canada); a pit entry
+    # bollard is a pit lane infringement (the rule above).
+    (r"bollard", "Failure to follow race director's instructions"),
     (r"double yellow|yellow flag|yellow", "Yellow Flag Infringement"),
     (r"blue flag", "Blue Flag Infringement"),
     (r"red flag|red light", "Red Flag Infringement"),
     (r"virtual safety car|\bvsc\b|safety car", "Safety Car Infringement"),
-    (r"false start|moving before|moved prior|jump start", "False Start"),
+    (r"false start|moving before|moved prior|moved before|jump start", "False Start"),
     (r"aborted start", "Aborted Start Infringement"),
     (r"rolling start", "Rolling Start Infringement"),
     (r"restart", "Restart Infringement"),
@@ -258,11 +288,14 @@ ALLEGATIONS = (
     (r"causing a collision|collision|colliding|contact", "Causing a Collision"),
     (r"unsafe condition", "Continuing in Unsafe Condition"),
     (r"dangerous", "Dangerous Driving"),
-    (r"driver aids", "Technical Infringement"),
+    (r"driver aids|clutch", "Technical Infringement"),
     (
-        r"press conference language|language|swear|team radio comments|team radio communication$",
+        r"press conference language|language|swear|team radio comments|team radio communication$|"
+        r"^team radio communications\b",
         "Language Infringement",
     ),
+    # Overtaking on the formation lap (2018 Bahrain) is a start procedure breach, not a radio one.
+    (r"overt\w+[^.]{0,30}formation lap", "Starting Grid Infringement"),
     (r"radio|formation lap", "Radio Communication"),
     (r"fan|media|parade|anthem|interview|press conference", "Media/Fan Activity Infringement"),
     (r"crossing the track|on foot|entered the track", "Crossing the Track w/o Permission"),
@@ -274,21 +307,21 @@ ALLEGATIONS = (
         r"physical assistance|weighbridge|drs|\bers\b|in gear|\bcds\b|covering|\bc\d+\.\d",
         "Technical Infringement",
     ),
-    (r"tyre|tire", "Tyre Procedure Infringement"),
+    (r"tyre|tire|wheels not all fitted|all wheels fitted", "Tyre Procedure Infringement"),
     (r"pit lane|pit-lane|pitlane", "Pit Lane Infringement"),
     (r"leaving the track", "Leaving the Track and Gaining an Advantage"),
 )
 # Titles that only say where it happened ("Turn 2 incident", "Incident with car 23 in turn 2"): the fact decides
 # first, and a collision is the fallback.
 WEAK_WORDS = re.compile(
-    r"\b(?:alleged(?:ly)?|incident|with|between|and|cars?|turn|in|at|of|the|t\d+|p\d|sq\d|q\d|\d+)\b"
+    r"\b(?:alleged(?:ly)?|incident|inicdent|with|between|and|cars?|turn|in|at|after|of|the|t\d+|p\d|sq\d|q\d|\d+)\b"
 )
 
 
 def weak_title(title: str) -> bool:
     if re.fullmatch(r"(?:alleged(?:ly)? )?leaving the track(?: (?:in|at) (?:turn|t) ?\d+)?", title):
         return True
-    return "incident" in title and not WEAK_WORDS.sub(" ", title).strip()
+    return re.search(r"incident|inicdent", title) is not None and not WEAK_WORDS.sub(" ", title).strip()
 
 
 OUTCOME_ORDER = (
@@ -321,6 +354,30 @@ def flat(md: str) -> str:
     return re.sub(r"\s+", " ", md).strip()
 
 
+def stem_of(stem: str, doc: dict) -> str:
+    """The file name in the hyphenated form DDocs uses from 2019 on ("offence-car-55-pit-lane-speeding"). 2018
+    names carry underscores and a document / event wrapper: "doc_8_-_2018_austrian_grand_prix_-_offence_-_car_55_…",
+    "2018_bahrain_grand_prix_2018_offence_-_car_44_gearbox_-_doc_16" and "2018_monaco_grand_prix_-_offence_-_car_33_
+    gearbox30" (the document number glued to the end); "2019-chinese-grand-prix-offence-…" loses its event prefix."""
+    name = stem
+    if "_" in stem:
+        name = re.sub(r"[_\s]+", "-", fold(stem).lower())
+        name = re.sub(r"-{2,}", "-", name).strip("-")
+        name = re.sub(r"^doc-\d+-\d{4}-[a-z-]*?grand-prix-", "", name)
+    # "2018_bahrain_grand_prix_2018_offence_…", also hyphenated ("2019-chinese-grand-prix-offence-car-10-…").
+    wrapped = re.match(r"^\d{4}-[a-z-]*?grand-prix-(?:\d{4}-)?", name)
+    if wrapped:
+        name = name[wrapped.end() :]
+        tail = re.search(r"-doc-\d+(?:-\d+)?$", name)
+        number = doc_number(doc)
+        if tail:
+            name = name[: tail.start()]
+        elif number:
+            # Glued document number ("…incident-with-car-1128-0" is car 11 in document 28).
+            name = re.sub(rf"(?<=[a-z0-9]){number}(?:-\d)?$", "", name)
+    return name.strip("-")
+
+
 def load(extracted: Path) -> list[dict]:
     docs = []
     for path in sorted(extracted.glob("[0-9][0-9][0-9][0-9]/*/*.json")):
@@ -335,7 +392,7 @@ def load(extracted: Path) -> list[dict]:
         doc["_path"] = path.relative_to(extracted).as_posix()
         doc["_year"] = int(path.parts[-3])
         doc["_event"] = path.parts[-2]
-        doc["_stem"] = path.stem
+        doc["_stem"] = stem_of(path.stem, doc)
         docs.append(doc)
     return docs
 
@@ -404,8 +461,11 @@ def map_events(docs: list[dict]) -> tuple[dict[tuple[int, str], dict], dict]:
 
 DECISION_STEM = re.compile(
     r"^(?:doc-\d+-|corrected-|correction-|replacement-for-document-\d+-)*(?:(?:race|sprint|qualifying)-)?"
-    r"(?:decisions?|infringe?ments?|offences?)\b"
+    r"(?:decisions?|infringe?ments?|offences?)\b|^correction-replaces-document-\d+-"
 )
+# Names that say nothing about the document (2018 Australian GP: "acfrog…" export names): a decision only when its
+# text has the stewards' "determine the following" and a Decision field.
+OPAQUE_STEM = re.compile(r"^acfrog")
 # Not a decision about a car / driver / team, or not one the curated file keeps.
 EXCLUDED_STEM = re.compile(
     r"deleted-lap|protest|right-of-review|review-of-decision|schedule|stewards-panel|notice-of-intention|"
@@ -423,11 +483,18 @@ SC_LIST = re.compile(r"sc2-sc1|sc1-sc2")
 
 def is_decision(doc: dict) -> bool:
     stem = doc["_stem"]
+    if OPAQUE_STEM.search(stem):
+        text = flat(doc["_md"])
+        return bool(re.search(r"determine the following", text) and re.search(r"\bDecision\b", text))
     if not DECISION_STEM.search(stem) or EXCLUDED_STEM.search(stem):
         return False
     if (SC_LIST.search(stem) or "starting-procedure" in stem) and not re.search(r"car-\d", stem):
         return False
-    return bool(re.search(r"No\s*/\s*Driver|Competitor|\|\s*Car\s*\|\s*Driver", flat(doc["_md"])))
+    # The last form: a 2018 decision extracted as one table of label rows ("| Fact | Car 9 passed | …").
+    return bool(
+        re.search(r"No\s*/\s*Driver|Competitor|\|\s*Car\s*\|\s*Driver", flat(doc["_md"]))
+        or re.search(r"(?m)^\|\s*Fact\s*\|.*\n(?:.*\n)*?\|\s*Decision\s*\|", doc["_md"])
+    )
 
 
 LABELS = (
@@ -534,6 +601,10 @@ def allegation_of(title: str, fact: str, offence: str) -> str:
                 return category
     if weak:
         return "Causing a Collision"
+    # Weighing (2018-2019: "failure to stop for weighing", "FIA scales") is technical unless a rule above matched
+    # (2025 Spain: weighed late against the Race Director's event notes).
+    if re.search(r"weigh|\bscales\b", low_title + " " + low_fact):
+        return "Technical Infringement"
     return ""
 
 
@@ -552,7 +623,7 @@ def money(text: str) -> float:
 
 GRID = (
     re.compile(
-        r"(?:drop|demot\w+|relegat\w+)\s+(?:of\s+|by\s+)?"
+        r"(?:drop|demot\w+|relegat\w+)\s+(?:of\s+|by\s+)?(?:a\s+)?(?:further\s+)?"
         + NUM
         + r"\s+(?:\(\d+\)\s+)?(?:grid\s+)?(?:positions?|places?)"
     ),
@@ -576,7 +647,7 @@ def outcome_of(decision: str) -> dict:
         o.append("DSQ")
     if re.search(r"drive[- ]through", low):
         o.append("Drive Through Penalty")
-    if re.search(r"stop[- ]and[- ]go", low):
+    if re.search(r"stop[\s-]*(?:and|&)?[\s-]*go\b", low):
         o.append("10 Second Stop and Go")
     for pattern in TIME:
         tp = pattern.search(low)
@@ -603,7 +674,9 @@ def outcome_of(decision: str) -> dict:
     if re.search(r"penalty laps?\b", low):
         o.append("Penalty Lap")
     if re.search(
-        r"lap times?\b[^.]{0,80}?\b(?:is|are) deleted|lap time\w* (?:\w+ )?deleted|deletion of (?:the )?lap", low
+        r"lap times?\b[^.]{0,80}?\b(?:is|are) deleted|lap time\w* (?:\w+ )?deleted|"
+        r"deletion of (?:the )?(?:relevant |\d+ )?lap",
+        low,
     ):
         o.append("Lap Time Deleted")
     if re.search(
@@ -611,7 +684,7 @@ def outcome_of(decision: str) -> dict:
         low,
     ):
         o.append("License Suspension")
-    if re.search(r"work of public interest|community service", low):
+    if re.search(r"work of public interest|community service|public service", low):
         o.append("Community Service")
     fine = money(decision)
     if fine > 0 or re.search(r"\bfined?\b", low):
@@ -846,8 +919,15 @@ def build(docs: list[dict]) -> tuple[list[dict], dict]:
             continue
         text = flat(doc["_md"])
         fields = block_fields(flat(re.sub(r"(?m)^\s*\|.*$", " ", doc["_md"])))
+        if "Decision" not in fields:
+            # A decision extracted as a table of label rows: its fields are the table's text.
+            fields = block_fields(text)
         head = fields.get("_head", "")
-        title = re.sub(r"^(?:doc-\d+-|corrected-|correction-|replacement-for-document-\d+-)*", "", doc["_stem"])
+        title = re.sub(
+            r"^(?:doc-\d+-|corrected-|correction-replaces-document-\d+-|correction-|replacement-for-document-\d+-)*",
+            "",
+            "" if OPAQUE_STEM.search(doc["_stem"]) else doc["_stem"],
+        )
         title = re.sub(r"^(?:(?:race|sprint|qualifying)-)?(?:decisions?|infringe?ments?|offences?)-", "", title)
         title = re.sub(r"^car-\d+-?", "", title).replace("-", " ")
         fact = fields.get("Fact", "")
@@ -911,6 +991,7 @@ def build(docs: list[dict]) -> tuple[list[dict], dict]:
             candidates.append(
                 dict(
                     _source=doc["_path"],
+                    _stem=doc["_stem"],
                     _hash=doc.get("source_hash"),
                     _doc=doc_number(doc),
                     _date=str(doc.get("date") or ""),
@@ -951,7 +1032,7 @@ def build(docs: list[dict]) -> tuple[list[dict], dict]:
             ref = int(match.group(1))
             if ref != row["_doc"]:
                 superseded.add((row["y"], row["_event"], ref))
-        match = re.match(r"replacement-for-document-(\d+)", row["_source"].split("/")[-1])
+        match = re.match(r"(?:replacement-for|correction-replaces)-document-(\d+)", row["_stem"])
         if match:
             superseded.add((row["y"], row["_event"], int(match.group(1))))
     rows: list[dict] = []
@@ -962,22 +1043,24 @@ def build(docs: list[dict]) -> tuple[list[dict], dict]:
             skipped["superseded"].append(row["_source"])
             continue
         title = re.sub(r"\b(?:v\d+|\d|updated|corrected|correction)$", "", row["_title"]).strip()
-        stem = row["_source"].rsplit("/", 1)[-1]
-        copy = bool(COPY_STEM.search(stem))
+        # "offence-car-99-correction-impeding-car-18" (2019) corrects "offence-car-99-impeding-car-18".
+        title = re.sub(r"\s+", " ", re.sub(r"\b(?:corrected|correction)\b", " ", title)).strip()
+        copy = bool(COPY_STEM.search(row["_stem"] + ".json") or re.search(r"-correct(?:ed|ion)-", row["_stem"]))
         same = seen.get(("same", row["y"], row["_event"], row["_car"], row["d"], row["t"], title))
         pdf = seen.get(("pdf", row["_hash"], row["d"], row["t"])) if row["_hash"] else None
         # A repeat inside one document (a table listing a car twice) is a separate decision. The same title in two
         # documents is one decision when one is a corrected / updated / replacement copy, both carry the same
         # document number or the same text (fact to reasons); otherwise "…-1", "…-2" are a driver's separate
-        # offences (fourth and fifth track-limits breaches).
+        # offences (fourth and fifth track-limits breaches). A corrected copy replaces only a decision of the same
+        # session (2018 Russia: the corrected P3 power unit decision leaves the P1 one).
         if (pdf and pdf[0] != row["_source"]) or (
             same
             and same[0] != row["_source"]
-            and (copy or same[2] or same[1] == row["_doc"] or same[3] == row["_body"])
+            and (((copy or same[2]) and same[4] == row["s"]) or same[1] == row["_doc"] or same[3] == row["_body"])
         ):
             skipped["corrected or duplicate copy"].append(row["_source"])
             continue
-        value = (row["_source"], row["_doc"], copy, row["_body"])
+        value = (row["_source"], row["_doc"], copy, row["_body"], row["s"])
         seen[("same", row["y"], row["_event"], row["_car"], row["d"], row["t"], title)] = value
         if row["_hash"]:
             seen[("pdf", row["_hash"], row["d"], row["t"])] = value

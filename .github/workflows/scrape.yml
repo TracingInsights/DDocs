@@ -94,15 +94,15 @@ jobs:
           git sparse-checkout add "extracted/${YEAR}/" "extracted/$((YEAR - 1))/"
           uv run --frozen python penalty_points.py
       - name: Build penalties dashboard
-        # Every stewards' decision from 2020 on, in the tif1ai penalties dashboard's shape
-        # (penalties_dashboard.py), from the extracted JSON + Markdown of every season since 2020.
+        # Every stewards' decision from 2018 on, in the tif1ai penalties dashboard's shape
+        # (penalties_dashboard.py), from the extracted JSON + Markdown of every season since 2018.
         # Never blocks the documents commit.
         if: always()
         continue-on-error: true
         run: |
           YEAR=$(date -u +%Y)
           PATTERNS=()
-          for y in $(seq 2020 "$YEAR"); do
+          for y in $(seq 2018 "$YEAR"); do
             PATTERNS+=("/extracted/${y}/**/*.json" "/extracted/${y}/**/*.md")
           done
           git sparse-checkout add "${PATTERNS[@]}"
