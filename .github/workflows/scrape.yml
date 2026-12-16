@@ -61,9 +61,12 @@ jobs:
         id: scrape
         env:
           # Cache TTL can be configured via environment variable
-          # Default is 2.5 hours (short TTL keeps event-driven dispatches responsive)
+          # Default is 2.5 hours; only scheduled runs reuse the saved listing
           DISCOVERY_CACHE_TTL_HOURS: "2.5"
-        run: uv run --frozen python scraper.py --output-dir documents
+          # A dispatched run means the VPS poller (or a person) saw a new document, so
+          # never answer it from the saved FIA listing, which can predate that document.
+          FORCE_REFRESH: ${{ github.event_name == 'workflow_dispatch' && '--force-refresh' || '' }}
+        run: uv run --frozen python scraper.py --output-dir documents $FORCE_REFRESH
       - name: Run transcript scraper
         id: scrape_transcripts
         # Run transcript scraper after main scraper completes (sequential execution)
